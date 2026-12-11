@@ -5,7 +5,7 @@
 <h1 align="center">ZipCraft</h1>
 
 <p align="center">
-  A simple, colorful archive manager for Windows.<br>
+  A simple, colorful archive manager for Windows and Mac.<br>
   Open almost any archive, make ZIP, 7z and ISO files, mount archives as drives, and extract straight from the right-click menu.
 </p>
 
@@ -13,6 +13,8 @@
   <a href="../../releases/latest"><b>Download the latest version</b></a>
   ·
   Windows 10 and 11 (64-bit)
+  ·
+  macOS 12 or newer (Apple Silicon and Intel)
   ·
   Free
 </p>
@@ -38,8 +40,8 @@
 
 **Drives and disk images**
 - Mount any archive as a drive letter, work in it like a USB stick, and save your changes back when you eject.
-- Mount ISO, VHD and VHDX disk images with Windows' own drive support.
-- Create ISO images from your files and folders.
+- Mount ISO, VHD and VHDX disk images with Windows' own drive support, or DMG, ISO and IMG images with macOS's.
+- Create ISO images from your files and folders (and DMG images on a Mac).
 
 **Tools**
 - Convert between formats, such as RAR to 7z or ZIP to 7z, one file or many.
@@ -48,18 +50,18 @@
 - Batch jobs: extract, test, convert or repair lots of archives at once.
 - Checksums: CRC32, MD5, SHA-1, SHA-256, SHA-512 and BLAKE2, with a "compare with" box.
 
-**Fits into Windows**
-- Extract here, Extract to its own folder and an ZipCraft menu right on the first Windows 11 right-click menu, with no "Show more options" needed.
-- "Compress with ZipCraft" on any file or folder.
+**Fits into Windows and macOS**
+- Windows: Extract here, Extract to its own folder and a ZipCraft menu right on the first Windows 11 right-click menu, with no "Show more options" needed. "Compress with ZipCraft" on any file or folder.
+- Mac: ZipCraft Quick Actions in Finder's right-click menu to extract, open, mount and compress. The usual ⌘ shortcuts, and the Trash.
 - Opens archives when you double-click them.
-- Light and dark mode, following Windows by default.
-- Updates itself: ZipCraft checks for new versions and installs them when you're ready. See what changed in **Settings → What's new**.
+- Light and dark mode, following your system by default.
+- Keeps up to date: ZipCraft checks for new versions by itself. See what changed in **Settings → What's new**.
 
 <p align="center">
   <img src="docs/screenshot-menu.png" width="820" alt="ZipCraft's menu for an archive, with extract, convert and mount options">
 </p>
 
-## Install
+## Install on Windows
 
 1. Open the [latest release](../../releases/latest) and download `ZipCraft-Setup-<version>.exe`.
 2. Run it and follow the steps.
@@ -67,13 +69,21 @@
 
 Windows may show a blue "Windows protected your PC" box, because the installer isn't signed with a paid certificate yet. Click **More info**, then **Run anyway**.
 
-After that, ZipCraft keeps itself up to date. You never need to come back here unless you want an older version.
+After that, ZipCraft updates itself. You never need to come back here unless you want an older version.
+
+## Install on Mac
+
+1. Open the [latest release](../../releases/latest) and download `ZipCraft-<version>-mac.dmg`. One download works on both Apple Silicon and Intel Macs.
+2. Open it and drag **ZipCraft** into **Applications**.
+3. The first time you open ZipCraft, macOS says it can't check the app for malicious software, because it isn't signed with a paid Apple developer certificate yet. Click **Done**, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to ZipCraft. You only do this once.
+
+The Finder Quick Actions appear under **Quick Actions** when you right-click a file. When a new version is out, ZipCraft tells you and the **Download** button brings you back here for the new DMG.
 
 ## Good to know
 
 - RAR files can be opened and extracted, but not created. Making RAR files needs WinRAR's own licensed compressor.
 - Mounting regular archives (ZIP, 7z, RAR and so on) unpacks them to a temporary folder first, so very large archives take a moment to mount.
-- If the right-click entries ever go missing, open **Settings** and click **Fix menu entries**.
+- If the Windows right-click entries ever go missing, open **Settings** and click **Fix menu entries**. On a Mac, turn the Quick Actions off and on again in **Settings**.
 
 ## Credits
 

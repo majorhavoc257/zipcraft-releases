@@ -1,5 +1,82 @@
-# Unzipper downloads
+<p align="center">
+  <img src="docs/icon.png" width="96" alt="Unzipper icon">
+</p>
 
-Installers for Unzipper, a simple archive manager for Windows.
+<h1 align="center">Unzipper</h1>
 
-Go to **Releases** on the right and download `Unzipper-Setup-<version>.exe`. Installed copies of Unzipper update themselves from here.
+<p align="center">
+  A simple, colorful archive manager for Windows.<br>
+  Open almost any archive, make ZIP, 7z and ISO files, mount archives as drives, and extract straight from the right-click menu.
+</p>
+
+<p align="center">
+  <a href="https://github.com/majorhavoc257/unzipper-releases/releases/latest"><b>Download the latest version</b></a>
+  ·
+  Windows 10 and 11 (64-bit)
+  ·
+  Free
+</p>
+
+<p align="center">
+  <img src="docs/screenshot-browse.png" width="820" alt="Unzipper browsing a ZIP file with a picture preview">
+</p>
+
+## Features
+
+**Open and extract**
+- Opens ZIP, 7z, RAR (including RAR5 and multi-part sets), TAR, GZ, BZ2, XZ, ZST, CAB, ISO, WIM, VHD, split `.001` files and 30+ other formats.
+- Browse inside an archive like a normal folder, and open archives inside archives.
+- Extract everything or just what you picked, or drag files out into Explorer.
+- Preview pictures, text, code, PDFs, audio and video without extracting anything.
+
+**Create and edit**
+- Make ZIP, 7z, TAR, TAR.GZ, TAR.BZ2, TAR.XZ, GZ, BZ2, XZ, WIM and ISO files.
+- AES-256 passwords for ZIP and 7z, with the option to hide file names in 7z.
+- Split archives into parts, or make self-extracting `.exe` archives.
+- Add, rename and delete files inside ZIP, 7z, TAR and WIM archives.
+- Edit a file straight from an archive: save it and Unzipper puts it back.
+
+**Drives and disk images**
+- Mount any archive as a drive letter, work in it like a USB stick, and save your changes back when you eject.
+- Mount ISO, VHD and VHDX disk images with Windows' own drive support.
+- Create ISO images from your files and folders.
+
+**Tools**
+- Convert between formats, such as RAR to 7z or ZIP to 7z, one file or many.
+- Test archives for errors and repair damaged ZIP files.
+- Find files by name across a whole folder, including inside every archive in it.
+- Batch jobs: extract, test, convert or repair lots of archives at once.
+- Checksums: CRC32, MD5, SHA-1, SHA-256, SHA-512 and BLAKE2, with a "compare with" box.
+
+**Fits into Windows**
+- Extract here, Extract to its own folder and an Unzipper menu right on the first Windows 11 right-click menu, with no "Show more options" needed.
+- "Compress with Unzipper" on any file or folder.
+- Opens archives when you double-click them.
+- Light and dark mode, following Windows by default.
+- Updates itself: Unzipper checks for new versions and installs them when you're ready. See what changed in **Settings → What's new**.
+
+<p align="center">
+  <img src="docs/screenshot-menu.png" width="820" alt="Unzipper's menu for an archive, with extract, convert and mount options">
+</p>
+
+## Install
+
+1. Open the [latest release](https://github.com/majorhavoc257/unzipper-releases/releases/latest) and download `Unzipper-Setup-<version>.exe`.
+2. Run it and follow the steps.
+3. Windows asks once for permission to add Unzipper to the Windows 11 right-click menu. Choose **Yes**.
+
+Windows may show a blue "Windows protected your PC" box, because the installer isn't signed with a paid certificate yet. Click **More info**, then **Run anyway**.
+
+After that, Unzipper keeps itself up to date. You never need to come back here unless you want an older version.
+
+## Good to know
+
+- RAR files can be opened and extracted, but not created. Making RAR files needs WinRAR's own licensed compressor.
+- Mounting regular archives (ZIP, 7z, RAR and so on) unpacks them to a temporary folder first, so very large archives take a moment to mount.
+- If the right-click entries ever go missing, open **Settings** and click **Fix menu entries**.
+
+## Credits
+
+Archive work is done by the [7-Zip](https://www.7-zip.org) engine by Igor Pavlov, bundled with the app under the GNU LGPL with the unRAR restriction. Its license is included in the installed app.
+
+This repository holds Unzipper's installers and release notes. The source code is kept private.

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/icon.png" width="96" alt="Unzipper icon">
+  <img src="docs/icon.png" width="96" alt="ZipCraft icon">
 </p>
 
-<h1 align="center">Unzipper</h1>
+<h1 align="center">ZipCraft</h1>
 
 <p align="center">
   A simple, colorful archive manager for Windows.<br>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/majorhavoc257/unzipper-releases/releases/latest"><b>Download the latest version</b></a>
+  <a href="../../releases/latest"><b>Download the latest version</b></a>
   ·
   Windows 10 and 11 (64-bit)
   ·
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshot-browse.png" width="820" alt="Unzipper browsing a ZIP file with a picture preview">
+  <img src="docs/screenshot-browse.png" width="820" alt="ZipCraft browsing a ZIP file with a picture preview">
 </p>
 
 ## Features
@@ -34,7 +34,7 @@
 - AES-256 passwords for ZIP and 7z, with the option to hide file names in 7z.
 - Split archives into parts, or make self-extracting `.exe` archives.
 - Add, rename and delete files inside ZIP, 7z, TAR and WIM archives.
-- Edit a file straight from an archive: save it and Unzipper puts it back.
+- Edit a file straight from an archive: save it and ZipCraft puts it back.
 
 **Drives and disk images**
 - Mount any archive as a drive letter, work in it like a USB stick, and save your changes back when you eject.
@@ -49,25 +49,25 @@
 - Checksums: CRC32, MD5, SHA-1, SHA-256, SHA-512 and BLAKE2, with a "compare with" box.
 
 **Fits into Windows**
-- Extract here, Extract to its own folder and an Unzipper menu right on the first Windows 11 right-click menu, with no "Show more options" needed.
-- "Compress with Unzipper" on any file or folder.
+- Extract here, Extract to its own folder and an ZipCraft menu right on the first Windows 11 right-click menu, with no "Show more options" needed.
+- "Compress with ZipCraft" on any file or folder.
 - Opens archives when you double-click them.
 - Light and dark mode, following Windows by default.
-- Updates itself: Unzipper checks for new versions and installs them when you're ready. See what changed in **Settings → What's new**.
+- Updates itself: ZipCraft checks for new versions and installs them when you're ready. See what changed in **Settings → What's new**.
 
 <p align="center">
-  <img src="docs/screenshot-menu.png" width="820" alt="Unzipper's menu for an archive, with extract, convert and mount options">
+  <img src="docs/screenshot-menu.png" width="820" alt="ZipCraft's menu for an archive, with extract, convert and mount options">
 </p>
 
 ## Install
 
-1. Open the [latest release](https://github.com/majorhavoc257/unzipper-releases/releases/latest) and download `Unzipper-Setup-<version>.exe`.
+1. Open the [latest release](../../releases/latest) and download `ZipCraft-Setup-<version>.exe`.
 2. Run it and follow the steps.
-3. Windows asks once for permission to add Unzipper to the Windows 11 right-click menu. Choose **Yes**.
+3. Windows asks once for permission to add ZipCraft to the Windows 11 right-click menu. Choose **Yes**.
 
 Windows may show a blue "Windows protected your PC" box, because the installer isn't signed with a paid certificate yet. Click **More info**, then **Run anyway**.
 
-After that, Unzipper keeps itself up to date. You never need to come back here unless you want an older version.
+After that, ZipCraft keeps itself up to date. You never need to come back here unless you want an older version.
 
 ## Good to know
 
@@ -79,4 +79,6 @@ After that, Unzipper keeps itself up to date. You never need to come back here u
 
 Archive work is done by the [7-Zip](https://www.7-zip.org) engine by Igor Pavlov, bundled with the app under the GNU LGPL with the unRAR restriction. Its license is included in the installed app.
 
-This repository holds Unzipper's installers and release notes. The source code is kept private.
+This repository holds ZipCraft's installers and release notes. The source code is kept private.
+
+ZipCraft was called Unzipper up to version 1.3. Installed copies of Unzipper update to ZipCraft by themselves and keep their settings.

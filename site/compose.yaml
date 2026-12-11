@@ -1,0 +1,9 @@
+# Unraid Compose Manager stack for zipcraft.app.
+# Point your Cloudflare Tunnel's public hostname at http://<unraid-ip>:8455
+services:
+  zipcraft-site:
+    image: ghcr.io/majorhavoc257/zipcraft-site:latest
+    container_name: zipcraft-site
+    restart: unless-stopped
+    ports:
+      - "8455:80"

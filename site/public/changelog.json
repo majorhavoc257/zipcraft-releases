@@ -1,0 +1,53 @@
+[
+  {
+    "version": "1.4.0",
+    "date": "2026-12-11",
+    "items": [
+      "Unzipper is now ZipCraft. Same app, new name: your settings, recent archives and right-click menu come with you.",
+      "Updates now come from the new zipcraft-releases page."
+    ]
+  },
+  {
+    "version": "1.3.0",
+    "date": "2026-12-11",
+    "items": [
+      "Mount as drive: give any archive or disk image its own drive letter. ISO and VHD files are mounted by Windows itself; other archives open as a drive and can save your edits back when you eject.",
+      "Disk images: open ISO, VHD, VHDX, IMG, VMDK, VDI and QCOW2 files, and create your own ISO images.",
+      "One-click convert: Convert to 7z or Convert to ZIP from the right-click menu, inside Unzipper or in File Explorer.",
+      "This changelog, plus a note after each update."
+    ]
+  },
+  {
+    "version": "1.2.1",
+    "date": "2026-12-11",
+    "items": [
+      "The Unzipper icon now shows next to its entries on the Windows 11 right-click menu.",
+      "Updates no longer ask Windows for permission each time."
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "date": "2026-12-11",
+    "items": [
+      "Extract here, Extract to its own folder, Unzipper and Compress with Unzipper on the first Windows 11 right-click menu.",
+      "Automatic updates: Unzipper checks for new versions and installs them when you restart."
+    ]
+  },
+  {
+    "version": "1.1.0",
+    "date": "2026-12-11",
+    "items": [
+      "More colour: tinted toolbar buttons, coloured sidebar and file type icons.",
+      "Extract here and Extract to its own folder directly on the right-click menu."
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-12-11",
+    "items": [
+      "First release: open 30+ formats including RAR, create ZIP, 7z, TAR and more.",
+      "Passwords, split archives, self-extracting archives, repair, test, checksums.",
+      "Preview without extracting, find inside archives, batch jobs, light and dark mode."
+    ]
+  }
+]

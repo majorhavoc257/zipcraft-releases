@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZipCraft: a simple, colorful archive manager for Windows</title>
+  <meta name="description" content="Open ZIP, 7z, RAR and 30+ other formats, make ZIP, 7z and ISO files, mount archives as drives, and extract straight from the Windows 11 right-click menu. Free.">
+  <meta name="theme-color" content="#2f6fec">
+  <meta property="og:title" content="ZipCraft">
+  <meta property="og:description" content="A simple, colorful archive manager for Windows. Free.">
+  <meta property="og:image" content="https://zipcraft.app/img/screenshot-browse.png">
+  <meta property="og:url" content="https://zipcraft.app/">
+  <link rel="icon" type="image/png" href="/img/icon.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/"><img src="/img/icon.png" alt="" width="28" height="28">ZipCraft</a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#compare">Compare</a>
+        <a href="#install">Install</a>
+        <a href="#changelog">What's new</a>
+      </nav>
+      <a class="btn btn-sm download-link" href="/download">Download</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <canvas id="hero-bg" aria-hidden="true"></canvas>
+      <div class="wrap hero-content">
+        <img class="hero-icon" src="/img/icon.png" alt="ZipCraft icon" width="88" height="88">
+        <h1>The archive manager<br><span class="grad">Windows should have come with.</span></h1>
+        <p class="lead">Open almost any archive, make ZIP, 7z and ISO files, mount archives as drives, and extract straight from the right-click menu. Simple, colorful and free.</p>
+        <div class="cta">
+          <a class="btn btn-lg download-link" href="/download">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.4 4.5v7H3zm0 13 7.4 1v-7H3zm8.4 1.2L21 21V12.5h-9.6zm0-15.3v7.1H21V3z"/></svg>
+            <span>Download for Windows</span>
+          </a>
+          <p class="meta"><span class="version-label">Latest version</span> · Windows 10 and 11 (64-bit) · Free</p>
+        </div>
+        <figure class="shot">
+          <img src="/img/screenshot-browse.png" width="1180" height="680" alt="ZipCraft browsing a ZIP file with a picture preview">
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="wrap">
+        <h2>Everything you need, nothing in the way</h2>
+        <p class="sub">All the archive tools of the big names, in a clean app that fits right into Windows.</p>
+        <div class="grid">
+          <article class="card" style="--c: var(--blue)">
+            <div class="badge"><svg viewBox="0 0 24 24"><path d="M4 7h6l2 2h8v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 12v5m-2.5-2.5L12 17l2.5-2.5"/></svg></div>
+            <h3>Open and extract</h3>
+            <ul>
+              <li>ZIP, 7z, RAR (RAR5 and multi-part), TAR, GZ, XZ, ZST, CAB, ISO and 30+ more</li>
+              <li>Browse inside archives like a folder, even archives in archives</li>
+              <li>Extract everything or just what you pick, or drag files into Explorer</li>
+              <li>Preview pictures, text, code, PDFs, audio and video without extracting</li>
+            </ul>
+          </article>
+          <article class="card" style="--c: var(--violet)">
+            <div class="badge"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M12 3v2m0 2v2m0 2v2"/><rect x="10" y="14" width="4" height="4" rx="1"/></svg></div>
+            <h3>Create and edit</h3>
+            <ul>
+              <li>Make ZIP, 7z, TAR, GZ, BZ2, XZ, WIM and ISO files</li>
+              <li>AES-256 passwords, with hidden file names in 7z</li>
+              <li>Split archives into parts or make self-extracting .exe files</li>
+              <li>Add, rename, delete and edit files right inside an archive</li>
+            </ul>
+          </article>
+          <article class="card" style="--c: var(--green)">
+            <div class="badge"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 14h.01M11 14h6"/></svg></div>
+            <h3>Drives and disk images</h3>
+            <ul>
+              <li>Mount any archive as a drive letter and use it like a USB stick</li>
+              <li>Save your changes back to the archive when you eject</li>
+              <li>Mount ISO, VHD and VHDX images with Windows' own drive support</li>
+              <li>Create ISO images from your files and folders</li>
+            </ul>
+          </article>
+          <article class="card" style="--c: var(--orange)">
+            <div class="badge"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+            <h3>Tools</h3>
+            <ul>
+              <li>Convert between formats, like RAR to 7z, one file or many</li>
+              <li>Test archives and repair damaged ZIP files</li>
+              <li>Find files across a folder, including inside every archive</li>
+              <li>Batch jobs and checksums: CRC32, MD5, SHA-1/256/512, BLAKE2</li>
+            </ul>
+          </article>
+          <article class="card" style="--c: var(--pink)">
+            <div class="badge"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg></div>
+            <h3>Fits into Windows</h3>
+            <ul>
+              <li>Extract and compress from the first Windows 11 right-click menu</li>
+              <li>No "Show more options" needed</li>
+              <li>Opens archives when you double-click them</li>
+              <li>Light and dark mode, following Windows</li>
+            </ul>
+          </article>
+          <article class="card" style="--c: var(--teal)">
+            <div class="badge"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Always up to date</h3>
+            <ul>
+              <li>ZipCraft checks for new versions by itself</li>
+              <li>Updates install when you're ready</li>
+              <li>See what changed in Settings, What's new</li>
+              <li>Powered by the trusted 7-Zip engine</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="split">
+          <div>
+            <h2>Right where you need it</h2>
+            <p>Right-click any archive to extract it, convert it to 7z or ZIP, or mount it as a drive. Right-click any file or folder to compress it. It all lives on the first Windows 11 menu, so it's one click away.</p>
+          </div>
+          <figure class="shot">
+            <img src="/img/screenshot-menu.png" width="1180" height="680" loading="lazy" alt="ZipCraft's menu for an archive, with extract, convert and mount options">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare" class="compare">
+      <div class="wrap">
+        <h2>How ZipCraft compares</h2>
+        <p class="sub">Every tool here is good at the basics. Here's where they differ.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th></th><th class="us">ZipCraft</th><th>WinRAR</th><th>7-Zip</th><th>PeaZip</th><th>Windows built-in</th></tr>
+            </thead>
+            <tbody>
+            <tr><th scope="row">Price</th><td class="t">Free</td><td class="t">Paid, with trial</td><td class="t">Free</td><td class="t">Free</td><td class="t">Free</td></tr>
+            <tr><th scope="row">Opens RAR, 7z, ISO and more</th><td class="y" title="Yes">✓</td><td class="y" title="Yes">✓</td><td class="y" title="Yes">✓</td><td class="y" title="Yes">✓</td><td class="t"><span class="y">✓</span> <small>recent Windows 11</small></td></tr>
+            <tr><th scope="row">Makes 7z files</th><td class="y" title="Yes">✓</td><td class="n" title="No">–</td><td class="y" title="Yes">✓</td><td class="y" title="Yes">✓</td><td class="t"><span class="y">✓</span> <small>recent Windows 11</small></td></tr>
+            <tr><th scope="row">Makes RAR files</th><td class="n" title="No">–</td><td class="y" title="Yes">✓</td><td class="n" title="No">–</td><td class="n" title="No">–</td><td class="n" title="No">–</td></tr>
+            <tr><th scope="row">Mounts any archive as a drive letter</th><td class="y" title="Yes">✓</td><td class="n" title="No">–</td><td class="n" title="No">–</td><td class="n" title="No">–</td><td class="t"><small>ISO and VHD only</small></td></tr>
+            <tr><th scope="row">On the first Windows 11 right-click menu</th><td class="y" title="Yes">✓</td><td class="y" title="Yes">✓</td><td class="t"><small>Under "Show more options"</small></td><td class="t"><small>Under "Show more options"</small></td><td class="y" title="Yes">✓</td></tr>
+            <tr><th scope="row">Dark mode</th><td class="y" title="Yes">✓</td><td class="y" title="Yes">✓</td><td class="n" title="No">–</td><td class="y" title="Yes">✓</td><td class="y" title="Yes">✓</td></tr>
+            <tr><th scope="row">Updates itself</th><td class="y" title="Yes">✓</td><td class="n" title="No">–</td><td class="n" title="No">–</td><td class="n" title="No">–</td><td class="y" title="Yes">✓</td></tr>
+            <tr><th scope="row">Open source</th><td class="n" title="No">–</td><td class="n" title="No">–</td><td class="y" title="Yes">✓</td><td class="y" title="Yes">✓</td><td class="n" title="No">–</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine">Based on each app's current Windows version and published features, December 2026. WinRAR, 7-Zip, PeaZip and Windows are trademarks of their owners; ZipCraft isn't affiliated with them. Spot something out of date? Let us know on the <a href="https://github.com/majorhavoc257/zipcraft-releases/issues">releases page</a>.</p>
+      </div>
+    </section>
+
+    <section id="install" class="install">
+      <div class="wrap narrow">
+        <h2>Install in a minute</h2>
+        <ol class="steps">
+          <li><span class="num">1</span><div><b>Download the installer.</b> <a class="download-link file-name" href="/download">ZipCraft-Setup.exe</a><span class="size"></span></div></li>
+          <li><span class="num">2</span><div><b>Run it.</b> If Windows shows a blue "Windows protected your PC" box, click <b>More info</b>, then <b>Run anyway</b>. That shows up because the installer isn't signed with a paid certificate yet.</div></li>
+          <li><span class="num">3</span><div><b>Allow the menu entries.</b> Windows asks once to add ZipCraft to the right-click menu. Choose <b>Yes</b>.</div></li>
+        </ol>
+        <p class="note">After that, ZipCraft keeps itself up to date. Older versions are on the <a href="https://github.com/majorhavoc257/zipcraft-releases/releases">releases page</a>.</p>
+      </div>
+    </section>
+
+    <section id="changelog" class="changelog">
+      <div class="wrap narrow">
+        <h2>What's new</h2>
+        <div id="releases" class="releases">
+          <p class="muted">Loading releases…</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="brand"><img src="/img/icon.png" alt="" width="22" height="22">ZipCraft</div>
+      <p>Archive work is done by the <a href="https://www.7-zip.org">7-Zip</a> engine by Igor Pavlov, bundled under the GNU LGPL with the unRAR restriction. RAR files can be opened and extracted, but not created.</p>
+      <p>ZipCraft was called Unzipper up to version 1.3. © <span id="year">2026</span> Daniel.</p>
+    </div>
+  </footer>
+
+  <script src="/hero-bg.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -26,9 +26,10 @@
 ## Features
 
 **Open and extract**
-- Opens ZIP, 7z, RAR (including RAR5 and multi-part sets), TAR, GZ, BZ2, XZ, ZST, CAB, ISO, WIM, VHD, split `.001` files and 30+ other formats.
+- Opens ZIP, 7z, RAR (including RAR5), TAR, GZ, BZ2, XZ, ZST, CAB, ISO, WIM, VHD, split `.001` files and 30+ other formats.
 - Browse inside an archive like a normal folder, and open archives inside archives.
-- Extract everything or just what you picked, or drag files out into Explorer.
+- Multi-part sets (`.part1.rar`, `.z01`, `.001`) show as one item with the total size, warn you when a part is missing, and open from any part. Plain split files can be joined back into one.
+- Extract everything or just what you picked, or drag files straight out of an archive into Explorer, Finder or the desktop.
 - Preview pictures, text, code, PDFs, audio and video without extracting anything. Press **Space** for a big Quick Look, and peek inside archives (even archives inside archives) just by selecting them.
 - Encrypted vaults: a password-locked archive (AES-256, file names hidden) that opens as its own drive while unlocked and locks itself when you close ZipCraft.
 
@@ -37,7 +38,7 @@
 - AES-256 passwords for ZIP and 7z, with the option to hide file names in 7z.
 - Split archives into parts, or make self-extracting `.exe` archives.
 - Add, rename and delete files inside ZIP, 7z, TAR and WIM archives.
-- Edit a file straight from an archive: save it and ZipCraft puts it back.
+- Edit a file straight from an archive: save it in your editor and ZipCraft puts it back by itself.
 
 **Drives and disk images**
 - Mount any archive as a drive letter, work in it like a USB stick, and save your changes back when you eject.
@@ -55,7 +56,8 @@
 - Windows: Extract here, Extract to its own folder and a ZipCraft menu right on the first Windows 11 right-click menu, with no "Show more options" needed. "Compress with ZipCraft" on any file or folder.
 - Mac: ZipCraft Quick Actions in Finder's right-click menu to extract, open, mount and compress. The usual ⌘ shortcuts, and the Trash.
 - Opens archives when you double-click them.
-- Keeps up to date: ZipCraft checks for new versions by itself. See what changed under the **?** button → **What's new**.
+- Taskbar progress, a jump list of recent archives, and a notification when a long job finishes while you're in another app.
+- Keeps up to date: ZipCraft checks for new versions by itself and installs them quietly when you click Restart now. See what changed under the **?** button → **What's new**.
 
 **Made to feel good**
 - A start screen you can drop anything on: archives open or extract, everything else gets packed.

@@ -54,8 +54,15 @@
 - Windows: Extract here, Extract to its own folder and a ZipCraft menu right on the first Windows 11 right-click menu, with no "Show more options" needed. "Compress with ZipCraft" on any file or folder.
 - Mac: ZipCraft Quick Actions in Finder's right-click menu to extract, open, mount and compress. The usual ⌘ shortcuts, and the Trash.
 - Opens archives when you double-click them.
-- Light and dark mode, following your system by default.
-- Keeps up to date: ZipCraft checks for new versions by itself. See what changed in **Settings → What's new**.
+- Keeps up to date: ZipCraft checks for new versions by itself. See what changed under the **?** button → **What's new**.
+
+**Made to feel good**
+- A start screen you can drop anything on: archives open or extract, everything else gets packed.
+- Light and dark mode, your choice of accent colour, compact or comfortable spacing, and see-through Mica or Acrylic windows on Windows 11 (translucent on Mac).
+- Grid view with picture thumbnails, even inside archives. Photo folders switch to it by themselves.
+- Smooth, subtle animations that follow your system's reduce-motion setting, or can be turned off.
+- Works with screen readers and the keyboard alone, with a high contrast mode and adjustable text size. Press **?** for every shortcut.
+- Optional error reports that you read before sending, with your file names and user name taken out. Off unless you turn it on.
 
 <p align="center">
   <img src="docs/screenshot-menu.png" width="820" alt="ZipCraft's menu for an archive, with extract, convert and mount options">
@@ -83,7 +90,7 @@ The Finder Quick Actions appear under **Quick Actions** when you right-click a f
 
 - RAR files can be opened and extracted, but not created. Making RAR files needs WinRAR's own licensed compressor.
 - Mounting regular archives (ZIP, 7z, RAR and so on) unpacks them to a temporary folder first, so very large archives take a moment to mount.
-- If the Windows right-click entries ever go missing, open **Settings** and click **Fix menu entries**. On a Mac, turn the Quick Actions off and on again in **Settings**.
+- If the Windows right-click entries ever go missing, open **Settings → Integration** and click **Fix menu entries**. On a Mac, turn the Quick Actions off and on again there.
 
 ## Credits
 

@@ -29,7 +29,8 @@
 - Opens ZIP, 7z, RAR (including RAR5 and multi-part sets), TAR, GZ, BZ2, XZ, ZST, CAB, ISO, WIM, VHD, split `.001` files and 30+ other formats.
 - Browse inside an archive like a normal folder, and open archives inside archives.
 - Extract everything or just what you picked, or drag files out into Explorer.
-- Preview pictures, text, code, PDFs, audio and video without extracting anything.
+- Preview pictures, text, code, PDFs, audio and video without extracting anything. Press **Space** for a big Quick Look, and peek inside archives (even archives inside archives) just by selecting them.
+- Encrypted vaults: a password-locked archive (AES-256, file names hidden) that opens as its own drive while unlocked and locks itself when you close ZipCraft.
 
 **Create and edit**
 - Make ZIP, 7z, TAR, TAR.GZ, TAR.BZ2, TAR.XZ, GZ, BZ2, XZ, WIM and ISO files.
@@ -58,7 +59,7 @@
 
 **Made to feel good**
 - A start screen you can drop anything on: archives open or extract, everything else gets packed.
-- Light and dark mode, your choice of accent colour, compact or comfortable spacing, and see-through Mica or Acrylic windows on Windows 11 (translucent on Mac).
+- Light, Sepia, Dark, Slate and OLED black themes, your choice of accent colour, compact or comfortable spacing, and see-through Mica or Acrylic windows on Windows 11 (translucent on Mac).
 - Grid view with picture thumbnails, even inside archives. Photo folders switch to it by themselves.
 - Smooth, subtle animations that follow your system's reduce-motion setting, or can be turned off.
 - Works with screen readers and the keyboard alone, with a high contrast mode and adjustable text size. Press **?** for every shortcut.
